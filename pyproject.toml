@@ -1,0 +1,19 @@
+[project]
+name = "fb-collector-for-phones"
+version = "0.1.0"
+description = "Facebook Marketplace phone collector adapted from QMC's car collector"
+requires-python = ">=3.12"
+dependencies = [
+    "camoufox==0.5.9",
+    "pydantic>=2",
+    "selectolax",
+]
+
+[dependency-groups]
+dev = ["pytest", "pytest-asyncio"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
